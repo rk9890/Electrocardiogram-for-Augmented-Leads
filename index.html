@@ -1,0 +1,28 @@
+       .lab-container {
+         background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+         font-family: 'Roboto', sans-serif;
+         padding: 20px;
+         border-radius: 15px;
+         box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+         animation: fadeIn 1s ease-in;
+       }
+       .body-diagram {
+         position: relative;
+         width: 400px;
+         height: 600px;
+         background: url('body-outline.png') no-repeat center;
+         border: 2px dashed #fff;
+         border-radius: 10px;
+       }
+       .drop-zone {
+         position: absolute;
+         width: 50px;
+         height: 50px;
+         background: rgba(255,255,255,0.8);
+         border-radius: 50%;
+         cursor: pointer;
+         transition: transform 0.3s;
+       }
+       .drop-zone:hover { transform: scale(1.1); }
+       @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+       
